@@ -25,11 +25,6 @@
   object-fit: contain;
 }
 
-/* Hide the WhatsApp button in the navbar on mobile */
-@media (max-width: 640px) {
-  .nav-whatsapp-btn { display: none; }
-}
-
 /* Footer social links */
 .ftr-social {
   display: flex;
@@ -81,7 +76,7 @@
   height: 60px;
   place-items: center;
   border-radius: 50%;
-  background: #25d366;
+  background: linear-gradient(135deg, #6424A5, #E91E63);
   color: #fff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   transition: transform 160ms ease, box-shadow 160ms ease;
@@ -110,7 +105,7 @@
   height: 60px;
   place-items: center;
   border-radius: 50%;
-  background: var(--teal-600);
+  background: linear-gradient(135deg, #6424A5, #E91E63);
   color: #fff;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   transition: transform 160ms ease, box-shadow 160ms ease;
