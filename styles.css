@@ -42,8 +42,8 @@ img { max-width: 100%; display: block; }
   transition: background var(--d-fast) var(--ease-out), border-color var(--d-fast) var(--ease-out);
   text-decoration: none;
 }
-.btn-primary { background: var(--ember-500); color: #fff; }
-.btn-primary:hover { background: var(--ember-600); text-decoration: none; }
+.btn-primary { background: linear-gradient(115deg, #6424A5, #E91E63); color: #fff; }
+.btn-primary:hover { background: linear-gradient(115deg, #512087, #C2185B); text-decoration: none; }
 .btn-secondary { background: transparent; color: var(--fg1); border-color: var(--border-strong); }
 .btn-secondary:hover { background: var(--bg-elevated); text-decoration: none; }
 .btn-dark { background: var(--slate-700); color: var(--fg-on-dark); }
