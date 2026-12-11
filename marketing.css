@@ -25,7 +25,7 @@
   object-fit: contain;
 }
 
-/* Hide the WhatsApp button in the navbar on mobile — Book Free Demo stays */
+/* Hide the WhatsApp button in the navbar on mobile */
 @media (max-width: 640px) {
   .nav-whatsapp-btn { display: none; }
 }
@@ -100,6 +100,35 @@
   height: 32px;
 }
 
+.call-float {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 60;
+  display: grid;
+  width: 60px;
+  height: 60px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--teal-600);
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.call-float:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+.call-float:focus-visible {
+  outline: 3px solid var(--fg1);
+  outline-offset: 3px;
+}
+.call-float svg {
+  width: 30px;
+  height: 30px;
+}
+
 /* "Who we serve" signal chips */
 .quote-signals {
   display: flex;
@@ -121,6 +150,10 @@
 @media (max-width: 640px) {
   .whatsapp-float {
     right: 18px;
+    bottom: 18px;
+  }
+  .call-float {
+    left: 18px;
     bottom: 18px;
   }
 }
