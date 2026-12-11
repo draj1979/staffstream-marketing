@@ -1,90 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200px" height="630px" viewBox="0 0 1200 630" preserveAspectRatio="xMinYMin meet">
-  <defs>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.5" fill="#303841" opacity="0.06"/>
-    </pattern>
-    <linearGradient id="cardTop" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#FBFBFA"/>
-    </linearGradient>
-  </defs>
-
-  <!-- page background, matches site's bone surface -->
-  <rect width="1200" height="630" fill="#F5F5F5"/>
-  <rect width="1200" height="630" fill="url(#dots)"/>
-
-  <!-- logo mark + wordmark -->
-  <rect x="64" y="54" width="40" height="40" rx="10" fill="#76ABAE"/>
-  <circle cx="76" cy="68" r="3.6" fill="#1C2128"/>
-  <circle cx="92" cy="68" r="3.6" fill="#1C2128"/>
-  <circle cx="84" cy="84" r="3.6" fill="#FF5722"/>
-  <text x="116" y="82" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="24" fill="#1C2128">Staffstream</text>
-
-  <!-- eyebrow pill -->
-  <rect x="64" y="120" width="418" height="34" rx="17" fill="#EEF5F5" stroke="#D8E7E8"/>
-  <circle cx="84" cy="137" r="4" fill="#FF5722"/>
-  <text x="98" y="142" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="13" letter-spacing="1.4" fill="#4E8487">OUTSOURCED MARKETING &amp; AUTOMATION</text>
-
-  <!-- headline -->
-  <text x="60" y="248" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#1C2128">Your outsourced</text>
-  <text x="60" y="316" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-style="italic" fill="#FF5722">marketing team.</text>
-
-  <!-- subtitle -->
-  <text x="64" y="368" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#455160">Social media, content, paid advertising and WhatsApp-based lead</text>
-  <text x="64" y="396" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#455160">engagement — for startups and SMEs.</text>
-
-  <!-- capability chips, echo the trust bar -->
-  <g font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#303841">
-    <rect x="64" y="428" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#CFD5DC"/>
-    <text x="139" y="450" text-anchor="middle">Social media</text>
-    <rect x="222" y="428" width="130" height="34" rx="17" fill="#FFFFFF" stroke="#CFD5DC"/>
-    <text x="287" y="450" text-anchor="middle">Content</text>
-    <rect x="360" y="428" width="140" height="34" rx="17" fill="#FFFFFF" stroke="#CFD5DC"/>
-    <text x="430" y="450" text-anchor="middle">Paid ads</text>
-    <rect x="508" y="428" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#CFD5DC"/>
-    <text x="583" y="450" text-anchor="middle">WhatsApp</text>
-  </g>
-
-  <!-- bottom rule + domain -->
-  <rect x="64" y="536" width="1072" height="2.5" fill="#FF5722" opacity="0.75"/>
-  <text x="64" y="574" font-family="Menlo, Consolas, monospace" font-size="15" fill="#5A6878">staffstream.in/marketing</text>
-  <text x="1136" y="574" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#8090A0">Built by Kartavya Technology</text>
-
-  <!-- WhatsApp chat mockup card, echoes the site's hero-vis -->
-  <g>
-    <rect x="700" y="96" width="436" height="404" rx="16" fill="url(#cardTop)" stroke="#CFD5DC"/>
-    <!-- window chrome -->
-    <rect x="700" y="96" width="436" height="46" rx="16" fill="#F2F4F6"/>
-    <rect x="700" y="126" width="436" height="16" fill="#F2F4F6"/>
-    <circle cx="726" cy="119" r="5" fill="#CFD5DC"/>
-    <circle cx="744" cy="119" r="5" fill="#CFD5DC"/>
-    <circle cx="762" cy="119" r="5" fill="#CFD5DC"/>
-    <rect x="784" y="110" width="220" height="18" rx="6" fill="#FFFFFF" stroke="#E7EAEE"/>
-    <text x="794" y="123" font-family="Menlo, Consolas, monospace" font-size="11" fill="#5A6878">wa.me/919180390353</text>
-
-    <!-- eyebrow -->
-    <text x="724" y="172" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="11" letter-spacing="1.2" fill="#8090A0">LEAD ENGAGEMENT · LIVE</text>
-
-    <!-- chat bubbles -->
-    <rect x="724" y="188" width="300" height="52" rx="14" fill="#242A32"/>
-    <text x="740" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ECEEF1">Hi! Saw your ad for weekend delivery</text>
-    <text x="740" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ECEEF1">slots — do you serve Andheri West?</text>
-
-    <rect x="812" y="252" width="324" height="52" rx="14" fill="#5F9A9D"/>
-    <text x="828" y="274" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF">Yes, we do! One-time order or</text>
-    <text x="828" y="292" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#FFFFFF">regular delivery?</text>
-
-    <rect x="724" y="316" width="210" height="34" rx="14" fill="#242A32"/>
-    <text x="740" y="338" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ECEEF1">Regular, for my cafe.</text>
-
-    <!-- status rows -->
-    <rect x="724" y="372" width="388" height="1" fill="#E7EAEE"/>
-    <text x="724" y="404" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#242A32">Prospect engaged from Instagram ad</text>
-    <rect x="1004" y="390" width="86" height="22" rx="11" fill="#D8E7E8"/>
-    <text x="1047" y="405" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="11" fill="#2B4849">QUALIFYING</text>
-
-    <text x="724" y="446" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#242A32">Requirement captured · B2B</text>
-    <rect x="984" y="432" width="106" height="22" rx="11" fill="#F2F4F6"/>
-    <text x="1037" y="447" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="11" fill="#455160">LEAD CAPTURED</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f1fb"/><stop offset="0.55" stop-color="#fdf0f6"/><stop offset="1" stop-color="#fff6ec"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b2d91"/><stop offset="0.62" stop-color="#e5197a"/><stop offset="1" stop-color="#f7931e"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e5197a" stop-opacity="0.16"/><stop offset="1" stop-color="#e5197a" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#fff3d6"/><stop offset="0.5" stop-color="#ffc46b"/><stop offset="1" stop-color="#f0803c"/></radialGradient>
+<linearGradient id="scene" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#f59a6b"/><stop offset="0.55" stop-color="#c2417b"/><stop offset="1" stop-color="#3a1b5e"/></linearGradient>
+<linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0816" stop-opacity="0"/><stop offset="1" stop-color="#0a0816" stop-opacity="0.94"/></linearGradient>
+<clipPath id="card"><rect x="760" y="70" width="380" height="490" rx="22"/></clipPath>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1050" cy="80" r="360" fill="url(#glow)"/>
+<image x="64" y="60" width="64" height="64" href="assets/logo1.png"/>
+<text x="144" y="104" font-family="Poppins" font-weight="700" font-size="34" fill="#1d1633">Staffstream</text>
+<text x="64" y="262" font-family="Poppins" font-weight="700" font-size="50" fill="#1d1633">Premium Instagram ads,</text>
+<text x="64" y="326" font-family="Poppins" font-weight="700" font-size="50" fill="url(#g)">made in minutes.</text>
+<text x="64" y="394" font-family="Poppins" font-weight="400" font-size="23" fill="#4a4360">An AI agent that writes and designs your posts</text>
+<text x="64" y="428" font-family="Poppins" font-weight="400" font-size="23" fill="#4a4360">with your logo, colours and contacts.</text>
+<rect x="64" y="504" width="250" height="58" rx="29" fill="url(#g)"/>
+<text x="189" y="541" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="23" fill="#fff">Start free</text>
+<text x="338" y="541" font-family="Poppins" font-weight="500" font-size="21" fill="#7a7391">staffstream.in</text>
+<g transform="rotate(3 950 315)">
+<rect x="750" y="62" width="400" height="506" rx="26" fill="#ffffff" stroke="#e9e3f1" stroke-width="2"/>
+<g clip-path="url(#card)">
+<rect x="760" y="70" width="380" height="490" fill="url(#scene)"/>
+<circle cx="1016" cy="250" r="104" fill="url(#sun)"/>
+<rect x="760" y="330" width="380" height="230" fill="url(#scrim)"/>
+<rect x="784" y="94" width="48" height="48" rx="13" fill="#fff"/>
+<image x="791" y="101" width="34" height="34" href="assets/logo1.png"/>
+<rect x="1084" y="94" width="48" height="48" rx="13" fill="#e5197a"/>
+<path transform="translate(1094 104) scale(1.1)" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z" fill="#fff"/>
+<rect x="784" y="388" width="36" height="5" rx="2.5" fill="#f7931e"/>
+<text x="784" y="432" font-family="Poppins" font-weight="700" font-size="30" fill="#fff">FREE DENTAL CAMPS</text>
+<text x="784" y="468" font-family="Poppins" font-weight="700" font-size="30" fill="#fff">FOR SCHOOLS</text>
+<rect x="784" y="486" width="150" height="34" rx="17" fill="#e5197a"/>
+<text x="859" y="509" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="15" fill="#fff">Book your camp</text>
+<text x="784" y="545" font-family="Poppins" font-weight="500" font-size="14" fill="#fff" fill-opacity="0.9">+91 98765 43210  ·  brightsmile.example</text>
+</g></g>
 </svg>

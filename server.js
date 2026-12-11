@@ -13,8 +13,21 @@ const mimeTypes = {
   '.svg': 'image/svg+xml',
 };
 
+// The legal pages live on the platform; the site only points at them.
+const PLATFORM = 'https://social.kartavyatech.com';
+const legalPages = {
+  '/privacy': '/privacy', '/privacy-policy': '/privacy',
+  '/terms': '/terms', '/termsofuse': '/terms', '/terms-of-use': '/terms', '/terms-of-service': '/terms',
+  '/data-deletion': '/data-deletion',
+};
+
 http.createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, `http://${req.headers.host}`).pathname);
+  const legal = legalPages[pathname.toLowerCase().replace(/\/+$/, '')];
+  if (legal) {
+    res.writeHead(301, { Location: `${PLATFORM}${legal}` }).end();
+    return;
+  }
   const requestedPath = pathname === '/' ? '/index.html' : pathname;
   const filePath = path.resolve(root, `.${requestedPath}`);
 
