@@ -46,5 +46,5 @@ http.createServer((req, res) => {
     res.end(content);
   });
 }).listen(port, '127.0.0.1', () => {
-  console.log(`Staffstream marketing site running at http://127.0.0.1:${port}`);
+  console.log(`BuzzPilot marketing site running at http://127.0.0.1:${port}`);
 });

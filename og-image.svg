@@ -11,7 +11,7 @@
 <rect width="1200" height="630" fill="url(#bg)"/>
 <circle cx="1050" cy="80" r="360" fill="url(#glow)"/>
 <image x="64" y="60" width="64" height="64" href="assets/logo1.png"/>
-<text x="144" y="104" font-family="Poppins" font-weight="700" font-size="34" fill="#1d1633">Staffstream</text>
+<text x="144" y="104" font-family="Poppins" font-weight="700" font-size="34" fill="#1d1633">BuzzPilot</text>
 <text x="64" y="262" font-family="Poppins" font-weight="700" font-size="50" fill="#1d1633">Premium Instagram ads,</text>
 <text x="64" y="326" font-family="Poppins" font-weight="700" font-size="50" fill="url(#g)">made in minutes.</text>
 <text x="64" y="394" font-family="Poppins" font-weight="400" font-size="23" fill="#4a4360">An AI agent that writes and designs your posts</text>
